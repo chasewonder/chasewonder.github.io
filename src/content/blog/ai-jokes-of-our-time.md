@@ -2,7 +2,7 @@
 title: 我们这个时代的AI笑话
 description: 如果在冬夜，一则轶闻
 pubDate: 2026-09-19
-updatedDate: 2026-11-20
+updatedDate: 2026-12-10
 tags:
   - AI
   - 笑话
@@ -68,3 +68,7 @@ AI写作最严厉的父亲
 [![十一月笑话配图：带有 Claude、OpenAI 和 Gemini 标志的漫画角色，对话框写着「有这时间不如多发两个模型」](/images/posts/ai-jokes-of-our-time/november-release-more-models-meme.png)](/images/posts/ai-jokes-of-our-time/november-release-more-models-meme.png)
 
 ## 十二月
+
+[![十二月笑话配图：紫发猫耳角色阅读封面写着「如何让中国大陆直连Antigravity」的书](/images/posts/ai-jokes-of-our-time/december-gemini-antigravity-meme.jpg)](/images/posts/ai-jokes-of-our-time/december-gemini-antigravity-meme.jpg)
+
+我所关心的，让Gemini...进入正轨...
